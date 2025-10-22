@@ -1,0 +1,14 @@
+btcusd_1-min_data.csv
+
+news_currencies_source_joinedResult.csv
+
+cryptoNewsDataset-main/
+
+*.csv
+
+.ipynb_checkpoints/
+
+*.zip
+
+__pycache__/
+*.pyc
